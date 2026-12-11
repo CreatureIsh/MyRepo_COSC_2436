@@ -1,9 +1,8 @@
-# COSC 2436- Programming Fundamentals III
+# COSC 2436- Algorithms Portfolio
 A semester-long collection of 12 chapter labs covering data structures
 and algorithms in Python. Each chapter folder contains the working
-program files plus a written lab report of all the topics discussed throughout the semester.
-The course focuses on data structures and algorithms, including topics such as searching, sorting, 
-recursion, linked lists, stacks, queues, trees, graphs, and algorithm analysis.
+program files and a written lab report documenting the corresponding
+test results and reflections.
 
 ## Author
 
@@ -11,7 +10,8 @@ Ismael Sanga Coulibaly - COSC 2436, Fall 2026
 
 ## Purpose
 
-This repository documents my progress throughout the course and organizes the programs and algorithms I develop during the semester.
+This repository documents my progress throughout the course and
+organizes the programs and algorithms I developed during the semester.
 
 
 ## Description
@@ -34,12 +34,20 @@ software development.
 
 - Python programming
 - Searching and sorting algorithms
+- Arrays and linked lists
 - Recursion
+- Divide and conquer
 - Stacks and queues
-- Linked lists
 - Hash tables
-- Trees
-- Graphs
+- Graphs and graph traversal
+- Binary search trees and balanced trees (AVL)
+- Huffman coding and data compression
+- Shortest-path algorithms
+- Greedy algorithms and approximation
+- Dynamic programming
+- K-Nearest Neighbors (KNN)
+- Classification and regression
+- Feature normalization
 - Algorithm efficiency and Big-O analysis
 
 ## Repository Structure
@@ -81,8 +89,8 @@ On Windows, the following command can also be used:
 python main.py
 ```
 
-To change or/and run another chapter, navigate into its corresponding folder
-and execute its Python program.
+To run another chapter, navigate to its corresponding folder
+and execute its `main.py` file.
 
 
 ## Requirements
