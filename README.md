@@ -72,13 +72,13 @@ For example, to run Chapter 1:
 
 ```bash
 cd CH01
-python3 main01.py
+python3 main.py
 ```
 
 On Windows, the following command can also be used:
 
 ```bash
-python main01.py
+python main.py
 ```
 
 To change or/and run another chapter, navigate into its corresponding folder
