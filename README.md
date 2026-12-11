@@ -9,9 +9,9 @@ recursion, linked lists, stacks, queues, trees, graphs, and algorithm analysis.
 
 Ismael Sanga Coulibaly - COSC 2436, Fall 2026
 
-### Purpose
+## Purpose
 
-The purpose of this repository is to document my progress throughout the course and organize the programs and algorithms I develop during the semester.
+This repository documents my progress throughout the course and organizes the programs and algorithms I develop during the semester.
 
 
 ## Description
@@ -30,7 +30,7 @@ Through these labs, I also developed a better understanding of how
 algorithmic concepts can be applied to real-world problems and
 software development.
 
-### Topics Covered
+## Topics Covered
 
 - Python programming
 - Searching and sorting algorithms
